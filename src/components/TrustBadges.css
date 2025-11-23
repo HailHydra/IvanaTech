@@ -1,0 +1,39 @@
+.trust-badges {
+  padding: 3rem 0;
+  background: hsl(var(--background));
+  border-top: 1px solid hsl(var(--border));
+  border-bottom: 1px solid hsl(var(--border));
+}
+
+.trust-badges-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 2rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 2rem;
+  flex-wrap: wrap;
+}
+
+.badge-item {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: hsl(var(--muted-foreground));
+  font-size: 0.875rem;
+}
+
+.badge-icon {
+  font-size: 1.25rem;
+}
+
+.badge-name {
+  font-weight: 500;
+}
+
+@media (max-width: 768px) {
+  .trust-badges-container {
+    justify-content: center;
+  }
+}
