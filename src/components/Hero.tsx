@@ -2,19 +2,15 @@ import { Button } from '@/components/ui/button';
 import { Star } from 'lucide-react';
 import heroImage from '@/assets/hero-turbines.jpg';
 import './Hero.css';
-
 const Hero = () => {
-  return (
-    <section className="hero">
+  return <section className="hero">
       <div className="hero-image-wrapper">
         <img src={heroImage} alt="Wind turbines in field" className="hero-image" />
         
         <div className="stats-card">
           <div className="stat-item">
             <div className="stat-stars">
-              {[...Array(5)].map((_, i) => (
-                <Star key={i} className="star-icon" fill="currentColor" />
-              ))}
+              {[...Array(5)].map((_, i) => <Star key={i} className="star-icon" fill="currentColor" />)}
             </div>
             <p className="stat-label">4.5+ Stars</p>
           </div>
@@ -36,7 +32,7 @@ const Hero = () => {
       </div>
 
       <div className="hero-container">
-        <div className="hero-content">
+        <div className="hero-content mx-[10px] rounded-2xl">
           <h1 className="hero-title">
             Effortless<br />
             solar solutions<br />
@@ -58,8 +54,6 @@ const Hero = () => {
           </div>
         </div>
       </div>
-    </section>
-  );
+    </section>;
 };
-
 export default Hero;
