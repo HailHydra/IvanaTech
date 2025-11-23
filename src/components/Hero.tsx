@@ -6,6 +6,35 @@ import './Hero.css';
 const Hero = () => {
   return (
     <section className="hero">
+      <div className="hero-image-wrapper">
+        <img src={heroImage} alt="Wind turbines in field" className="hero-image" />
+        
+        <div className="stats-card">
+          <div className="stat-item">
+            <div className="stat-stars">
+              {[...Array(5)].map((_, i) => (
+                <Star key={i} className="star-icon" fill="currentColor" />
+              ))}
+            </div>
+            <p className="stat-label">4.5+ Stars</p>
+          </div>
+          
+          <div className="stat-divider"></div>
+          
+          <div className="stat-item">
+            <p className="stat-value">100+</p>
+            <p className="stat-label">Ratings</p>
+          </div>
+          
+          <div className="stat-divider"></div>
+          
+          <div className="stat-item">
+            <p className="stat-value">85K+</p>
+            <p className="stat-label">Customers</p>
+          </div>
+        </div>
+      </div>
+
       <div className="hero-container">
         <div className="hero-content">
           <h1 className="hero-title">
@@ -26,35 +55,6 @@ const Hero = () => {
               Check your home's <span className="text-accent">compatibility</span> now:
             </p>
             <Button className="cta-button">Get a quote</Button>
-          </div>
-        </div>
-
-        <div className="hero-image-wrapper">
-          <img src={heroImage} alt="Wind turbines in field" className="hero-image" />
-          
-          <div className="stats-card">
-            <div className="stat-item">
-              <div className="stat-stars">
-                {[...Array(5)].map((_, i) => (
-                  <Star key={i} className="star-icon" fill="currentColor" />
-                ))}
-              </div>
-              <p className="stat-label">4.5+ Stars</p>
-            </div>
-            
-            <div className="stat-divider"></div>
-            
-            <div className="stat-item">
-              <p className="stat-value">100+</p>
-              <p className="stat-label">Ratings</p>
-            </div>
-            
-            <div className="stat-divider"></div>
-            
-            <div className="stat-item">
-              <p className="stat-value">1aa.5</p>
-              <p className="stat-label">Customers</p>
-            </div>
           </div>
         </div>
       </div>
