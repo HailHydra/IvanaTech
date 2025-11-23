@@ -26,7 +26,6 @@
   flex-direction: column;
   gap: 1.5rem;
   box-shadow: 0 10px 40px rgba(0, 0, 0, 0.1);
-  clip-path: ellipse(75% 40% at 50% 100%);
 }
 
 .hero-title {
