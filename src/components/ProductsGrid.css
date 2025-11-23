@@ -1,0 +1,113 @@
+.products-grid {
+  padding: 5rem 0;
+  background: hsl(var(--primary));
+}
+
+.products-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 2rem;
+}
+
+.products-header {
+  text-align: center;
+  margin-bottom: 3rem;
+}
+
+.products-title {
+  font-size: 2.5rem;
+  font-weight: 400;
+  line-height: 1.3;
+  color: hsl(var(--primary-foreground));
+  margin-bottom: 1rem;
+}
+
+.title-accent {
+  color: hsl(var(--accent));
+}
+
+.products-description {
+  color: hsl(var(--primary-foreground));
+  opacity: 0.8;
+  font-size: 0.95rem;
+  line-height: 1.6;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.products-list {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1.5rem;
+}
+
+.product-card {
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  padding: 2rem;
+  border-radius: 1rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.product-card:hover {
+  background: rgba(255, 255, 255, 0.08);
+  transform: translateY(-2px);
+}
+
+.product-card-light {
+  background: hsl(var(--card));
+}
+
+.product-card-light:hover {
+  background: hsl(var(--card));
+  opacity: 0.95;
+}
+
+.product-name {
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: hsl(var(--primary-foreground));
+  margin-bottom: 0.5rem;
+}
+
+.product-card-light .product-name {
+  color: hsl(var(--foreground));
+}
+
+.product-description {
+  color: hsl(var(--primary-foreground));
+  opacity: 0.7;
+  font-size: 0.875rem;
+  line-height: 1.5;
+}
+
+.product-card-light .product-description {
+  color: hsl(var(--muted-foreground));
+  opacity: 1;
+}
+
+.product-arrow {
+  width: 1.5rem;
+  height: 1.5rem;
+  color: hsl(var(--primary-foreground));
+  opacity: 0.6;
+  flex-shrink: 0;
+}
+
+.product-card-light .product-arrow {
+  color: hsl(var(--foreground));
+}
+
+@media (max-width: 768px) {
+  .products-list {
+    grid-template-columns: 1fr;
+  }
+
+  .products-title {
+    font-size: 2rem;
+  }
+}
