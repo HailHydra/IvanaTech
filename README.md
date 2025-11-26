@@ -1,73 +1,147 @@
-# Welcome to your Lovable project
+# Ivana Tech - Digital Solutions Website
 
-## Project info
+A modern, responsive website built with JavaScript React showcasing Ivana Tech's digital transformation services and solutions.
 
-**URL**: https://lovable.dev/projects/8f40dfa1-4e40-41f9-8e25-447e2c57df7f
+## 🚀 Tech Stack
 
-## How can I edit this code?
+### **Frontend Framework**
+- **React 18.3.1** - Modern React with hooks and functional components
+- **JavaScript (ES6+)** - Clean, maintainable JavaScript without TypeScript overhead
 
-There are several ways of editing your application.
+### **Build Tools & Development**
+- **Vite 5.4.19** - Fast development server and optimized builds
+- **React Plugin** - Standard React integration for Vite
 
-**Use Lovable**
+### **Styling & UI**
+- **Tailwind CSS 3.4.18** - Utility-first CSS framework for rapid development
+- **shadcn/ui** - High-quality, accessible React components
+- **Custom CSS** - Enhanced styling for hero sections and animations
 
-Simply visit the [Lovable Project](https://lovable.dev/projects/8f40dfa1-4e40-41f9-8e25-447e2c57df7f) and start prompting.
+### **Routing & State Management**
+- **React Router DOM 6.30.1** - Client-side routing
+- **TanStack Query 5.83.0** - Server state management and data fetching
 
-Changes made via Lovable will be committed automatically to this repo.
+### **UI Components & Icons**
+- **Radix UI** - Unstyled, accessible component primitives
+- **Lucide React 0.462.0** - Beautiful, consistent icon library
+- **Sonner 1.7.4** - Toast notifications
 
-**Use your preferred IDE**
+### **Form Handling & Validation**
+- **React Hook Form 7.61.1** - Performant forms with easy validation
+- **Zod 3.25.76** - TypeScript-first schema validation (used for runtime validation)
 
-If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
+## 📁 Project Structure
 
-The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
-
-Follow these steps:
-
-```sh
-# Step 1: Clone the repository using the project's Git URL.
-git clone <YOUR_GIT_URL>
-
-# Step 2: Navigate to the project directory.
-cd <YOUR_PROJECT_NAME>
-
-# Step 3: Install the necessary dependencies.
-npm i
-
-# Step 4: Start the development server with auto-reloading and an instant preview.
-npm run dev
+```
+src/
+├── components/          # Reusable React components
+│   ├── ui/             # shadcn/ui components
+│   ├── Hero.jsx        # Landing hero section
+│   ├── Header.jsx      # Navigation header
+│   ├── Footer.jsx      # Footer with contact info
+│   └── ...             # Other page sections
+├── pages/              # Route components
+│   ├── Index.jsx       # Main landing page
+│   └── NotFound.jsx    # 404 error page
+├── assets/             # Static assets (images, logos)
+├── App.jsx             # Main app component
+└── main.jsx            # Application entry point
 ```
 
-**Edit a file directly in GitHub**
+## 🎯 Key Features
 
-- Navigate to the desired file(s).
-- Click the "Edit" button (pencil icon) at the top right of the file view.
-- Make your changes and commit the changes.
+- **Responsive Design** - Mobile-first approach with Tailwind CSS
+- **Component Architecture** - Modular, reusable React components
+- **Modern Development** - Fast hot reload with Vite
+- **SEO Optimized** - Semantic HTML5 structure
+- **Performance** - Optimized builds and lazy loading
 
-**Use GitHub Codespaces**
+## 🛠️ Development
 
-- Navigate to the main page of your repository.
-- Click on the "Code" button (green button) near the top right.
-- Select the "Codespaces" tab.
-- Click on "New codespace" to launch a new Codespace environment.
-- Edit files directly within the Codespace and commit and push your changes once you're done.
+### **Prerequisites**
+- Node.js (v16 or higher)
+- npm or yarn
 
-## What technologies are used for this project?
+### **Getting Started**
 
-This project is built with:
+```bash
+# Clone the repository
+git clone https://github.com/Rishpal27/ivanatech.git
 
-- Vite
-- TypeScript
-- React
-- shadcn-ui
-- Tailwind CSS
+# Navigate to project directory
+cd ivanatech
 
-## How can I deploy this project?
+# Install dependencies
+npm install
 
-Simply open [Lovable](https://lovable.dev/projects/8f40dfa1-4e40-41f9-8e25-447e2c57df7f) and click on Share -> Publish.
+# Start development server
+npm run dev
 
-## Can I connect a custom domain to my Lovable project?
+# Build for production
+npm run build
 
-Yes, you can!
+# Preview production build
+npm run preview
+```
 
-To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
+### **Available Scripts**
 
-Read more here: [Setting up a custom domain](https://docs.lovable.dev/features/custom-domain#custom-domain)
+- `npm run dev` - Start development server
+- `npm run build` - Build for production
+- `npm run build:dev` - Build in development mode
+- `npm run preview` - Preview production build
+- `npm run lint` - Run ESLint
+
+## 🎨 Design System
+
+### **Color Palette**
+- **Primary**: Green tones (#10b981, #34d399)
+- **Accent**: Emerald gradients
+- **Neutral**: Gray scale for text and backgrounds
+
+### **Typography**
+- Modern, clean sans-serif fonts
+- Responsive font sizes using Tailwind classes
+- Consistent heading hierarchy
+
+## 📦 Why This Stack?
+
+### **React + JavaScript**
+- **Simplicity**: No TypeScript overhead, faster development
+- **Performance**: Smaller bundle sizes, faster compilation
+- **Flexibility**: Easy to understand and modify
+
+### **Vite**
+- **Speed**: Lightning-fast hot module replacement
+- **Modern**: ES modules, optimized builds out of the box
+- **Developer Experience**: Minimal configuration, great DX
+
+### **Tailwind CSS**
+- **Rapid Development**: Utility classes speed up styling
+- **Consistency**: Design system built-in
+- **Performance**: Purges unused CSS automatically
+
+### **shadcn/ui**
+- **Accessibility**: WCAG compliant components
+- **Customization**: Easy to theme and modify
+- **Modern**: Built on Radix UI primitives
+
+## 🚀 Deployment
+
+This project is optimized for deployment on any modern hosting platform:
+
+- **Vercel** - Zero-config deployment
+- **Netlify** - Static site hosting
+- **GitHub Pages** - Free static hosting
+- **AWS S3/CloudFront** - Enterprise hosting
+
+## 📄 License
+
+This project is proprietary to Ivana Tech. All rights reserved.
+
+## 🤝 Support
+
+For questions or support regarding this project, please contact:
+- **Email**: contact@ivanatech.com
+- **Phone**: +91 98679 55748
+- **Location**: Mumbai, Maharashtra, India
