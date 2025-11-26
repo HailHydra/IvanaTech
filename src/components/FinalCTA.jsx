@@ -1,7 +1,7 @@
 import { CheckCircle } from 'lucide-react';
 import { Button } from '@/components/ui/button';
-import familyImage from '@/assets/family-outdoors.jpg';
-import solarImage from '@/assets/solar-installation.jpg';
+import heroImage from '@/assets/hero-turbines.jpg';
+import ceoImage from '@/assets/ceo-portrait.jpg';
 import './FinalCTA.css';
 
 const benefits = [
@@ -52,11 +52,11 @@ const FinalCTA = () => {
 
         <div className="cta-images">
           <div className="cta-image-card primary-card">
-            <img src={familyImage} alt="Happy family with solar panels" className="cta-image" />
+            <img src={heroImage} alt="Technology innovation" className="cta-image" />
             <div className="image-label">Our Digital Evolution</div>
           </div>
           <div className="cta-image-card secondary-card">
-            <img src={solarImage} alt="Solar panel installation" className="cta-image" />
+            <img src={ceoImage} alt="Leadership team" className="cta-image" />
             <div className="image-label">Client Success Stories</div>
           </div>
         </div>
