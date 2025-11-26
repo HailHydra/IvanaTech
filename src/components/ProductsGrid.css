@@ -58,15 +58,6 @@
   transform: translateY(-2px);
 }
 
-.product-card-light {
-  background: hsl(var(--card));
-}
-
-.product-card-light:hover {
-  background: hsl(var(--card));
-  opacity: 0.95;
-}
-
 .product-name {
   font-size: 1.25rem;
   font-weight: 600;
@@ -74,20 +65,11 @@
   margin-bottom: 0.5rem;
 }
 
-.product-card-light .product-name {
-  color: hsl(var(--foreground));
-}
-
 .product-description {
   color: hsl(var(--primary-foreground));
   opacity: 0.7;
   font-size: 0.875rem;
   line-height: 1.5;
-}
-
-.product-card-light .product-description {
-  color: hsl(var(--muted-foreground));
-  opacity: 1;
 }
 
 .product-arrow {

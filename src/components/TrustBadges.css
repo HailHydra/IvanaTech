@@ -1,8 +1,9 @@
 .trust-badges {
   padding: 3rem 0;
-  background: hsl(var(--background));
+  background: white;
   border-top: 1px solid hsl(var(--border));
   border-bottom: 1px solid hsl(var(--border));
+
 }
 
 .trust-badges-container {

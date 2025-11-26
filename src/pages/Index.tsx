@@ -1,12 +1,13 @@
-import Header from '@/components/Header';
-import Hero from '@/components/Hero';
-import TrustBadges from '@/components/TrustBadges';
-import WhatSetsApart from '@/components/WhatSetsApart';
-import ProductsGrid from '@/components/ProductsGrid';
-import CoreValues from '@/components/CoreValues';
-import Testimonials from '@/components/Testimonials';
-import FinalCTA from '@/components/FinalCTA';
-import Footer from '@/components/Footer';
+import {
+  Header,
+  Hero,
+  TrustBadges,
+  ProductsGrid,
+  Testimonials,
+  FinalCTA,
+  Footer
+} from '@/components';
+import AboutSection from '@/components/AboutSectionNew';
 
 const Index = () => {
   return (
@@ -14,9 +15,8 @@ const Index = () => {
       <Header />
       <Hero />
       <TrustBadges />
-      <WhatSetsApart />
       <ProductsGrid />
-      <CoreValues />
+      <AboutSection />
       <Testimonials />
       <FinalCTA />
       <Footer />

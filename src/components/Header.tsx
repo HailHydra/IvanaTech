@@ -1,27 +1,27 @@
 import { Leaf } from 'lucide-react';
-import { Button } from '@/components/ui/button';
-import './Header.css';
+import { Button } from '@/components';
 
-const Header = () => {
+export const Header = () => {
   return (
-    <header className="header">
-      <div className="header-container">
-        <div className="header-logo">
-          <Leaf className="logo-icon" />
-          <span className="logo-text">Wingly</span>
+    <header className="absolute top-0 left-0 right-0 z-20 bg-transparent py-6">
+      <div className="container mx-auto px-8 flex items-center justify-between">
+        <div className="flex items-center gap-2">
+          <Leaf className="w-6 h-6 text-accent" />
+          <span className="text-xl font-semibold text-foreground">Ivana Tech</span>
         </div>
         
-        <nav className="header-nav">
-          <a href="#about" className="nav-link">About</a>
-          <a href="#services" className="nav-link">Services</a>
-          <a href="#projects" className="nav-link">Projects</a>
-          <a href="#contact" className="nav-link">Contact</a>
-        </nav>
-
-        <Button className="header-cta">Contact us</Button>
+        <div className="hidden md:flex items-center gap-4">
+          <a href="#products" className="text-sm text-foreground/80 hover:text-foreground transition-colors">
+            Products
+          </a>
+          <a href="#pricing" className="text-sm text-foreground/80 hover:text-foreground transition-colors">
+            Pricing
+          </a>
+          <Button size="sm" className="bg-black hover:bg-gray-800">
+            Contact us
+          </Button>
+        </div>
       </div>
     </header>
   );
 };
-
-export default Header;

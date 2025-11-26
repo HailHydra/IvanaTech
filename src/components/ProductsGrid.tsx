@@ -1,37 +1,36 @@
-import { ArrowRight } from 'lucide-react';
+import { ArrowRight, Users, Clipboard, Layout, Cpu, MessageSquare } from 'lucide-react';
 import './ProductsGrid.css';
 
 const ProductsGrid = () => {
-  const products = [
+  const services = [
     {
-      name: 'Heat Pumps',
-      description: 'Efficient heating solutions for your home.',
+      name: 'CRMs',
+      description: 'Custom CRM solutions to streamline your customer relationships and boost sales efficiency.',
       color: 'primary',
+      icon: <Users className="w-6 h-6" />
     },
     {
-      name: 'EV Chargers',
-      description: 'Charge your electric vehicle at home.',
-      color: 'light',
+      name: 'EHR',
+      description: 'Secure and compliant Electronic Health Record systems for healthcare providers.',
+      icon: <Clipboard className="w-6 h-6" />
     },
     {
-      name: 'Solar Panels',
-      description: 'Clean & renewable energy.',
+      name: 'Landing Pages',
+      description: 'High-converting, responsive landing pages designed to capture leads.',
       color: 'primary',
+      icon: <Layout className="w-6 h-6" />
     },
     {
-      name: 'Virtual Plants',
-      description: 'VPP. Community-driven energy networks.',
+      name: 'AI Solutions',
+      description: 'Leverage AI to automate processes and enhance decision-making.',
       color: 'primary',
+      icon: <Cpu className="w-6 h-6" />
     },
     {
-      name: 'Commercial Solar',
-      description: 'Scalable solar solutions for businesses.',
+      name: 'WhatsApp Automation',
+      description: 'Automate customer interactions and marketing campaigns.',
       color: 'primary',
-    },
-    {
-      name: 'Solar Batteries',
-      description: 'Store and manage your clean energy.',
-      color: 'primary',
+      icon: <MessageSquare className="w-6 h-6" />
     },
   ];
 
@@ -40,24 +39,29 @@ const ProductsGrid = () => {
       <div className="products-container">
         <div className="products-header">
           <h2 className="products-title">
-            Transforming energy for<br />
-            <span className="title-accent">greener tomorrow</span>
+            Digital Solutions for<br />
+            <span className="title-accent">Your Business</span>
           </h2>
           <p className="products-description">
-            Power your home with sustainable, renewable energy solutions from Wingly. 
-            Choose from a diverse range of products crafted to meet your needs.
+            Transform your business with our innovative technology solutions.
+            We deliver cutting-edge services designed to drive growth and efficiency.
           </p>
         </div>
 
         <div className="products-list">
-          {products.map((product, index) => (
+          {services.map((service, index) => (
             <div 
               key={index} 
-              className={`product-card ${product.color === 'light' ? 'product-card-light' : ''}`}
+              className="product-card"
             >
-              <div>
-                <h3 className="product-name">{product.name}</h3>
-                <p className="product-description">{product.description}</p>
+              <div className="flex items-start">
+                <div className="p-2 mr-4 rounded-lg bg-green-50 text-green-600">
+                  {service.icon}
+                </div>
+                <div>
+                  <h3 className="product-name">{service.name}</h3>
+                  <p className="product-description">{service.description}</p>
+                </div>
               </div>
               <ArrowRight className="product-arrow" />
             </div>

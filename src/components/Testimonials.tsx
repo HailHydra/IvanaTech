@@ -1,5 +1,5 @@
-import { Star } from 'lucide-react';
-import { Button } from '@/components/ui/button';
+import { useState } from 'react';
+import { ArrowLeft, ArrowRight } from 'lucide-react';
 import testimonial1 from '@/assets/testimonial-1.jpg';
 import testimonial2 from '@/assets/testimonial-2.jpg';
 import testimonial3 from '@/assets/testimonial-3.jpg';
@@ -12,69 +12,85 @@ const Testimonials = () => {
   const testimonials = [
     {
       name: 'Emilia Johnson',
-      text: 'I\'ve been very impressed with the quality of work. The team was very professional and efficient. Highly recommend their services!',
+      text: "Ivana Tech quietly became the operating system for our product team. Experiments that took weeks to coordinate now ship in days.",
       image: testimonial1,
     },
     {
       name: 'Miguel Ferreira',
-      text: 'Absolutely love our new solar panels! Not only are they saving us money, but they look great and perform efficiently all year.',
+      text: 'We consolidated three tools into one. Our roadmap, releases, and customer feedback now live in a single, opinionated workspace.',
       image: testimonial2,
     },
     {
       name: 'Robert Wells',
-      text: 'Switching to solar was the best decision. The installation process was smooth, and the team answered all my questions.',
+      text: 'The analytics inside Ivana Tech let us see exactly which features move the needle. It changed how we prioritize overnight.',
       image: testimonial3,
     },
     {
       name: 'Sarah Martin',
-      text: 'The solar installation was completed ahead of schedule. The team was incredibly professional and took care of every detail.',
+      text: 'Rollouts used to be stressful. Now we flip a feature flag, watch usage live, and safely ramp to 100% when we\'re confident.',
       image: testimonial4,
     },
     {
       name: 'James Garcia',
-      text: 'Their customer service is top-notch. From quote to installation, everything went smoothly and I couldn\'t be happier!',
+      text: 'As a fast-growing SaaS, we needed clarity, not more dashboards. Ivana Tech gives us a single source of truth for product health.',
       image: testimonial5,
     },
     {
       name: 'Steven Harrison',
-      text: 'Really happy I decided to trust Wingly with my solar needs. They made the transition to clean energy so easy.',
+      text: 'The biggest win is alignment. Engineering, product, and GTM finally look at the same metrics, in the same tool, every day.',
       image: testimonial6,
     },
   ];
+
+  const [activeIndex, setActiveIndex] = useState(0);
+
+  const current = testimonials[activeIndex];
+
+  const handlePrev = () => {
+    setActiveIndex((prev) => (prev - 1 + testimonials.length) % testimonials.length);
+  };
+
+  const handleNext = () => {
+    setActiveIndex((prev) => (prev + 1) % testimonials.length);
+  };
 
   return (
     <section className="testimonials">
       <div className="testimonials-container">
         <h2 className="testimonials-title">
-          Experience the difference<br />
-          <span className="title-muted">through their words</span>
+          Product teams that ship<br />
+          <span className="title-muted">faster with Ivana Tech</span>
         </h2>
 
-        <div className="testimonials-grid">
-          {testimonials.map((testimonial, index) => (
-            <div key={index} className="testimonial-card">
-              <div className="testimonial-header">
-                <img 
-                  src={testimonial.image} 
-                  alt={testimonial.name} 
-                  className="testimonial-avatar"
-                />
-                <div>
-                  <h3 className="testimonial-name">{testimonial.name}</h3>
-                  <div className="testimonial-stars">
-                    {[...Array(5)].map((_, i) => (
-                      <Star key={i} className="star-icon" fill="currentColor" />
-                    ))}
-                  </div>
-                </div>
-              </div>
-              <p className="testimonial-text">{testimonial.text}</p>
-            </div>
-          ))}
-        </div>
+        <div className="testimonials-stack">
+          <div className="background-card background-card--one" />
+          <div className="background-card background-card--two" />
 
-        <div className="testimonials-cta">
-          <Button className="view-all-button">View all</Button>
+          <article key={current.name} className="testimonial-card testimonial-card--active">
+            <div className="testimonial-card-inner">
+              <div className="testimonial-text-block">
+                <div className="testimonial-indicator" />
+                <p className="testimonial-main-text">{current.text}</p>
+                <p className="testimonial-meta">{current.name}</p>
+              </div>
+
+              <div className="testimonial-image-block">
+                <img
+                  src={current.image}
+                  alt={current.name}
+                  className="testimonial-hero-image"
+                />
+              </div>
+            </div>
+          </article>
+        </div>
+        <div className="testimonials-controls">
+          <button type="button" className="nav-circle" onClick={handlePrev} aria-label="Previous testimonial">
+            <ArrowLeft className="nav-icon" />
+          </button>
+          <button type="button" className="nav-circle" onClick={handleNext} aria-label="Next testimonial">
+            <ArrowRight className="nav-icon" />
+          </button>
         </div>
       </div>
     </section>
