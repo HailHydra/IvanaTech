@@ -7,6 +7,7 @@ import './Hero.css';
 import awsLogo from '@/assets/AWS-Logo_Full-Color_1000x600.23165eb2b9af9cc8e068e74fbabc28222d091298.png';
 import googleCloudLogo from '@/assets/gcloud.jpg';
 import shieldIcon from '@/assets/icon.png';
+import heroImage from '@/assets/hero-turbines.jpg';
 
 export const Hero = () => {
   const [email, setEmail] = useState('');
@@ -28,8 +29,8 @@ export const Hero = () => {
     <section className="hero">
       <div className="hero-image-wrapper">
         <img 
-          src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1920&q=80" 
-          alt="Technology background" 
+          src={heroImage}
+          alt="Technology innovation background" 
           className="hero-image"
         />
       </div>
