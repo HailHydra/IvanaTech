@@ -254,20 +254,76 @@ body::before {
   box-sizing: border-box;
   
   @media (min-width: 768px) {
-    padding: 2rem 4rem;
+    .hero-container {
+      margin-top: 50px;
+      padding: 2rem 3rem;
+      justify-content: flex-start;
+    }
   }
   
   @media (min-width: 1024px) {
+    .hero-container {
     position: absolute;
     left: 5%;
-    right: auto;
     top: 50%;
     transform: translateY(-50%);
-    justify-content: flex-start;
-    padding: 2rem 4rem;
     max-width: 50%;
+    padding: 2rem 4rem;
   }
-  
+  }
+  @media(max-width:767px){
+    .hero {
+      margin-top: 100px;
+      padding: 0;
+      min-height: auto;
+    }
+
+    .hero-container {
+      position: static !important;
+      transform: none !important;
+      max-width: 100%;
+      padding: 0.5rem 1rem !important;
+      display: flex;
+      justify-content: center;
+    }
+
+    .hero-content {
+     margin-top:50px;
+     width: 100;
+     padding: 1.25rem 1rem !important;
+     border-radius: 14px;
+    }
+
+    .hero-title {
+     font-size: 1.6rem !important;
+     line-height: 1.25;
+    }
+
+    .hero-description {
+     font-size: 0.95rem !important;
+     margin: 0.75rem 0 1.25rem 0;
+    }
+
+    .cta-text {
+     font-size: 0.9rem;
+    }
+
+    .hero-input-wrapper {
+     flex-direction: column !important;
+     gap: 0.75rem;
+    }
+
+    .hero-input {
+     font-size: 0.9rem;
+     padding: 0.75rem 1rem;
+    }
+
+    .cta-button {
+      width: 100%;
+      padding: 0.9rem;
+     font-size: 1rem;
+    }
+  }
   @media (max-width: 1023px) {
     position: static;
     transform: none;
