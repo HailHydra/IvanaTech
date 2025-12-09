@@ -1,7 +1,6 @@
 import {
   Header,
   Hero,
-  TrustBadges,
   ProductsGrid,
   Testimonials,
   FinalCTA,
@@ -14,7 +13,7 @@ const Index = () => {
     <div className="min-h-screen">
       <Header />
       <Hero />
-      <TrustBadges />
+
       <ProductsGrid />
       <AboutSection />
       <Testimonials />

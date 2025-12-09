@@ -4,13 +4,15 @@ body::before {
 
 .hero {
   position: relative;
-  min-height: 120vh; /* Increased from 100vh to 120vh */
+  min-height: 120vh;
+  /* Increased from 100vh to 120vh */
   overflow: hidden;
   margin-top: 0;
   padding-top: 0;
   display: flex;
   align-items: center;
-  padding-bottom: 4rem; /* Add some padding at the bottom */
+  padding-bottom: 4rem;
+  /* Add some padding at the bottom */
 }
 
 .hero-image-wrapper {
@@ -29,8 +31,9 @@ body::before {
 
 .trusted-by {
   position: absolute;
-  background: #ffffff; /* White background */
-  padding: 4rem 2rem 2rem; /* Slightly increased top padding to accommodate larger icon */
+  background: rgba(255, 255, 255, 0.2);
+  /* Semi‑transparent glass effect */
+  padding: 4rem 2rem 2rem;
   border-radius: 24px;
   z-index: 10;
   text-align: center;
@@ -42,8 +45,42 @@ body::before {
   transform: translateY(-50%);
   color: #000000;
   overflow: visible;
-
+  backdrop-filter: blur(12px);
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.2);
 }
+
+@media (max-width: 767px) {
+  .trusted-by {
+    position: relative !important;
+    top: auto !important;
+    right: auto !important;
+    transform: none !important;
+    margin-top: 1.5rem;
+    width: 100%;
+  }
+
+  .hero-content {
+    margin-bottom: 7rem;
+  }
+
+  .hero {
+    flex-direction: column;
+    padding: 6rem 1.5rem 2rem !important;
+    margin-top: 0;
+  }
+}
+
+@media (max-width: 768px) {
+  .trusted-by {
+    position: relative !important;
+    transform: none;
+    margin: 2rem auto 0;
+    max-width: 100%;
+    width: 100%;
+    padding: 2rem 1rem;
+  }
+}
+
 
 .trusted-by::before {
   content: '';
@@ -83,7 +120,7 @@ body::before {
     padding: 1.5rem;
   }
 }
-  
+
 /* Adjust for small screens */
 @media (max-width: 767px) {
   .trusted-by {
@@ -131,35 +168,39 @@ body::before {
   gap: 1.5rem;
   margin: 2rem 0 0;
   align-items: center;
-  
-  @media (max-width: 767px) {
-    flex-direction: row;
-    flex-wrap: wrap;
-    justify-content: center;
-    gap: 0.75rem;
-  }
 }
 
 .logo-container {
-  display: flex;
+  position: relative;
+  transform: translateY(12px);
   align-items: center;
   justify-content: center;
   width: 100%;
   padding: 1.5rem;
+  gap: 0.5rem;
   background: rgba(255, 255, 255, 0.1);
   border-radius: 8px;
-  border: 1px solid #e5e7eb;
+  /* border: 1px solid #e5e7eb; */
+  transform: translateY(12px);
   transition: all 0.2s ease;
   box-sizing: border-box;
-  
+
   @media (max-width: 1023px) {
     min-height: 100px;
     padding: 1.5rem;
   }
-  
+
   @media (max-width: 767px) {
     min-height: 90px;
     padding: 1.25rem;
+  }
+}
+
+@media (min-width: 1024px) {
+  .logo-container {
+    flex-direction: row;
+    justify-content: center;
+    gap: 1rem;
   }
 }
 
@@ -176,7 +217,7 @@ body::before {
   color: #000000;
   text-align: center;
   transition: color 0.2s ease;
-  
+
   @media (min-width: 768px) {
     margin-top: 0.5rem;
     font-size: 0.75rem;
@@ -194,20 +235,23 @@ body::before {
 }
 
 .trusted-logo {
-  height: 28px;
+  height: 32px;
   width: auto;
   max-width: 80%;
   object-fit: contain;
   transition: all 0.2s ease;
   margin: 0 auto;
-  opacity: 0.8;
-  
+  opacity: 0.9;
+  filter: drop-shadow(0 0 8px rgba(255, 255, 255, 0.8));
+  /* border: 2px solid rgba(255, 255, 255, 0.4); */
+  border-radius: 4px;
+
   @media (min-width: 768px) {
-    height: 35px;
+    height: 38px;
   }
-  
+
   @media (min-width: 1024px) {
-    height: 40px;
+    height: 44px;
   }
 }
 
@@ -232,7 +276,8 @@ body::before {
   height: 60%;
   object-fit: contain;
   transition: transform 0.3s ease;
-  transform: scale(2.5); /* Increased size of the image */
+  transform: scale(2.5);
+  /* Increased size of the image */
 }
 
 .shield-icon:hover .shield-image {
@@ -252,7 +297,7 @@ body::before {
   padding: 2rem 1rem;
   z-index: 2;
   box-sizing: border-box;
-  
+
   @media (min-width: 768px) {
     .hero-container {
       margin-top: 50px;
@@ -260,18 +305,19 @@ body::before {
       justify-content: flex-start;
     }
   }
-  
+
   @media (min-width: 1024px) {
     .hero-container {
-    position: absolute;
-    left: 5%;
-    top: 50%;
-    transform: translateY(-50%);
-    max-width: 50%;
-    padding: 2rem 4rem;
+      position: absolute;
+      left: 5%;
+      top: 50%;
+      transform: translateY(-50%);
+      max-width: 50%;
+      padding: 2rem 4rem;
+    }
   }
-  }
-  @media(max-width:767px){
+
+  @media(max-width:767px) {
     .hero {
       margin-top: 100px;
       padding: 0;
@@ -288,42 +334,44 @@ body::before {
     }
 
     .hero-content {
-     margin-top:50px;
-     width: 100;
-     padding: 1.25rem 1rem !important;
-     border-radius: 14px;
+      margin-top: 50px;
+      margin-bottom: 50px;
+      width: 100;
+      padding: 1.25rem 1rem !important;
+      border-radius: 14px;
     }
 
     .hero-title {
-     font-size: 1.6rem !important;
-     line-height: 1.25;
+      font-size: 1.6rem !important;
+      line-height: 1.25;
     }
 
     .hero-description {
-     font-size: 0.95rem !important;
-     margin: 0.75rem 0 1.25rem 0;
+      font-size: 0.95rem !important;
+      margin: 0.75rem 0 1.25rem 0;
     }
 
     .cta-text {
-     font-size: 0.9rem;
+      font-size: 0.9rem;
     }
 
     .hero-input-wrapper {
-     flex-direction: column !important;
-     gap: 0.75rem;
+      flex-direction: column !important;
+      gap: 0.75rem;
     }
 
     .hero-input {
-     font-size: 0.9rem;
-     padding: 0.75rem 1rem;
+      font-size: 0.9rem;
+      padding: 0.75rem 1rem;
     }
 
     .cta-button {
       width: 100%;
       padding: 0.9rem;
-     font-size: 1rem;
+      font-size: 1rem;
     }
   }
+
   @media (max-width: 1023px) {
     position: static;
     transform: none;
@@ -331,6 +379,7 @@ body::before {
     padding: 2rem 1.5rem;
   }
 }
+
 /*.hero-container {
   height: 85vh;
   padding: 40px;
@@ -418,7 +467,7 @@ body::before {
     width: calc(100% - 3rem);
     padding: 2rem 1.5rem;
   }
-  
+
   .trusted-by:hover {
     transform: none;
   }
@@ -442,28 +491,28 @@ body::before {
     margin: 2rem 1rem 1.5rem;
     padding: 1.5rem;
   }
-  
+
   .trusted-by {
     padding: 1.5rem 1rem;
     width: calc(100% - 2rem);
     margin: 1.5rem auto 0;
   }
-  
+
   .logo-container {
     padding: 1rem 0.75rem;
     min-height: 140px;
   }
-  
+
   .trusted-logo {
     height: 50px;
     padding: 0.5rem;
     max-width: 160px;
   }
-  
+
   .trusted-logos {
     gap: 1rem;
   }
-  
+
   .company-name {
     font-size: 0.8rem;
     margin-top: 0.5rem;

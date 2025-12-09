@@ -7,7 +7,7 @@ import './Hero.css';
 import awsLogo from '@/assets/AWS-Logo_Full-Color_1000x600.23165eb2b9af9cc8e068e74fbabc28222d091298.png';
 import googleCloudLogo from '@/assets/gcloud.jpg';
 import shieldIcon from '@/assets/icon.png';
-import heroImage from '@/assets/hero-turbines.jpg';
+import heroImage from '@/assets/download.png';
 
 export const Hero = () => {
   const [email, setEmail] = useState('');
@@ -28,9 +28,9 @@ export const Hero = () => {
   return (
     <section className="hero">
       <div className="hero-image-wrapper">
-        <img 
+        <img
           src={heroImage}
-          alt="Technology innovation background" 
+          alt="Technology innovation background"
           className="hero-image"
         />
       </div>
@@ -41,9 +41,9 @@ export const Hero = () => {
             Transform Your Business with
             <span className="text-accent"> Digital Innovation</span>
           </h1>
-          
+
           <p className="hero-description">
-            We build cutting-edge digital solutions that drive growth, 
+            We build cutting-edge digital solutions that drive growth,
             streamline operations, and create exceptional customer experiences.
           </p>
 
@@ -51,7 +51,7 @@ export const Hero = () => {
             <p className="cta-text">
               Get started with a free consultation and see how we can help your business thrive.
             </p>
-            
+
             <div className="hero-input-wrapper">
               <input
                 type="email"
@@ -77,8 +77,8 @@ export const Hero = () => {
         <div className="trusted-logos">
           {trustedCompanies.map((company, index) => (
             <div key={index} className="logo-container">
-              <img 
-                src={company.logo} 
+              <img
+                src={company.logo}
                 alt={company.alt}
                 className="trusted-logo"
               />

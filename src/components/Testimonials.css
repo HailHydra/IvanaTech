@@ -141,12 +141,17 @@
   from {
     transform: translateX(16px);
   }
+
   to {
     transform: translateX(0);
   }
 }
 
 @media (max-width: 768px) {
+  .testimonials {
+    padding: 3rem 0;
+  }
+
   .testimonials-title {
     font-size: 2rem;
   }

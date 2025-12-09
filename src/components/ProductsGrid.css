@@ -85,6 +85,10 @@
 }
 
 @media (max-width: 768px) {
+  .products-grid {
+    padding: 3rem 0;
+  }
+
   .products-list {
     grid-template-columns: 1fr;
   }
