@@ -83,14 +83,6 @@ const AboutSection = () => {
               <p className="mt-4 text-lg text-gray-600 leading-relaxed max-w-3xl font-medium">
                 Today, that promise has evolved into a global mission—helping companies worldwide transform their digital presence with technology that empowers, inspires, and delights. Every project we undertake carries forward that original spark.
               </p>
-              <div className="mt-8">
-                <a
-                  href="#contact"
-                  className="inline-flex items-center justify-center px-6 py-3 border border-transparent text-base font-medium rounded-full shadow-lg text-white bg-teal-600 hover:bg-teal-700 transition duration-300 transform hover:scale-[1.02] focus:outline-none focus:ring-4 focus:ring-teal-500 focus:ring-opacity-50"
-                >
-                  Meet the Team
-                </a>
-              </div>
             </div>
           </div>
         </div>

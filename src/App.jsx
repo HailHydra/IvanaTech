@@ -4,6 +4,12 @@ import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
 import { BrowserRouter, Routes, Route } from "react-router-dom";
 import Index from "./pages/Index";
 import NotFound from "./pages/NotFound";
+import CRMs from "./pages/CRMs";
+import EHR from "./pages/EHR";
+import LandingPages from "./pages/Landing-Pages";
+import AISolutions from "./pages/AI-Solutions";
+import WhatsAppAutomation from "./pages/WhatsApp-Automation";
+import ECommerce from "./pages/E-Commerce";
 
 const queryClient = new QueryClient();
 
@@ -14,6 +20,12 @@ const App = () => (
       <BrowserRouter>
         <Routes>
           <Route path="/" element={<Index />} />
+          <Route path="/CRMs" element={<CRMs />} />
+          <Route path="/EHR" element={<EHR />} />
+          <Route path="/Landing-Pages" element={<LandingPages />} />
+          <Route path="/AI-Solutions" element={<AISolutions />} />
+          <Route path="/WhatsApp-Automation" element={<WhatsAppAutomation />} />
+          <Route path="/E-Commerce" element={<ECommerce />} />
           <Route path="*" element={<NotFound />} />
         </Routes>
       </BrowserRouter>

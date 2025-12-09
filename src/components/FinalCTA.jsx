@@ -49,27 +49,57 @@ const FinalCTA = () => {
           <div className="order-1">
             <div className="inline-flex items-center px-4 py-2 rounded-full bg-teal-900/50 border border-teal-500/30 text-teal-100 text-sm font-semibold mb-6 shadow-sm backdrop-blur-sm">
               <span className="w-2 h-2 rounded-full bg-teal-400 mr-2 animate-pulse"></span>
-              Timeline of Excellence
+              Why Choose Ivana Tech?
             </div>
 
             <h2 className="text-4xl font-serif font-extrabold text-white sm:text-5xl lg:text-6xl mb-6 leading-tight">
-              Our Journey in <span className="text-transparent bg-clip-text bg-gradient-to-r from-teal-400 to-green-300">Digital Transformation</span>
+              Why Choose Ivana Tech?
             </h2>
 
+            <p className="text-lg text-green-100/90 mb-4 leading-relaxed max-w-xl">
+              Experience, Innovation, and Results That Matter
+            </p>
+
             <p className="text-lg text-green-100/90 mb-8 leading-relaxed max-w-xl">
-              From landing pages to comprehensive CRM solutions - evolving with technology to serve you better.
+              Choosing the right technology partner is essential for long-term growth. Ivana Tech delivers reliable, high-performance digital solutions backed by proven expertise and a deep understanding of modern business needs.
             </p>
 
             <div className="grid sm:grid-cols-2 gap-6 mb-10">
-              {benefits.map((benefit, index) => (
-                <div key={index} className="bg-white p-6 rounded-2xl border border-teal-100 shadow-lg hover:shadow-xl transition-all duration-300 hover:-translate-y-1 group">
-                  <div className="w-10 h-10 bg-teal-50 rounded-full flex items-center justify-center mb-4 text-teal-600 group-hover:bg-teal-100 transition-colors">
-                    <CheckCircle size={20} />
-                  </div>
-                  <h3 className="text-lg font-bold text-gray-900 mb-2">{benefit.title}</h3>
-                  <p className="text-sm text-gray-600 leading-relaxed">{benefit.description}</p>
+              {/* Top Left Box */}
+              <div className="bg-white p-6 rounded-2xl border border-teal-100 shadow-lg hover:shadow-xl transition-all duration-300 hover:-translate-y-1 group">
+                <div className="w-10 h-10 bg-teal-50 rounded-full flex items-center justify-center mb-4 text-teal-600 group-hover:bg-teal-100 transition-colors">
+                  <CheckCircle size={20} />
                 </div>
-              ))}
+                <h3 className="text-lg font-bold text-gray-900 mb-2">Practical Industry Experience</h3>
+                <p className="text-sm text-gray-600 leading-relaxed">We began by building high-performing landing pages, giving us real insight into how businesses start and scale their digital presence.</p>
+              </div>
+
+              {/* Top Right Box */}
+              <div className="bg-white p-6 rounded-2xl border border-teal-100 shadow-lg hover:shadow-xl transition-all duration-300 hover:-translate-y-1 group">
+                <div className="w-10 h-10 bg-teal-50 rounded-full flex items-center justify-center mb-4 text-teal-600 group-hover:bg-teal-100 transition-colors">
+                  <CheckCircle size={20} />
+                </div>
+                <h3 className="text-lg font-bold text-gray-900 mb-2">Expanding Technical Capabilities</h3>
+                <p className="text-sm text-gray-600 leading-relaxed">Over time, our work evolved into CRM development, automation workflows, AI solutions, and enterprise-grade platforms.</p>
+              </div>
+
+              {/* Bottom Left Box */}
+              <div className="bg-white p-6 rounded-2xl border border-teal-100 shadow-lg hover:shadow-xl transition-all duration-300 hover:-translate-y-1 group">
+                <div className="w-10 h-10 bg-teal-50 rounded-full flex items-center justify-center mb-4 text-teal-600 group-hover:bg-teal-100 transition-colors">
+                  <CheckCircle size={20} />
+                </div>
+                <h3 className="text-lg font-bold text-gray-900 mb-2">End-to-End Modern Solutions</h3>
+                <p className="text-sm text-gray-600 leading-relaxed">We now create complete digital ecosystems, including CRMs, EHRs, e-commerce platforms, and AI-powered tools, each designed for scalability and performance.</p>
+              </div>
+
+              {/* Bottom Right Box */}
+              <div className="bg-white p-6 rounded-2xl border border-teal-100 shadow-lg hover:shadow-xl transition-all duration-300 hover:-translate-y-1 group">
+                <div className="w-10 h-10 bg-teal-50 rounded-full flex items-center justify-center mb-4 text-teal-600 group-hover:bg-teal-100 transition-colors">
+                  <CheckCircle size={20} />
+                </div>
+                <h3 className="text-lg font-bold text-gray-900 mb-2">Client-Focused Delivery</h3>
+                <p className="text-sm text-gray-600 leading-relaxed">Our approach prioritises your goals. We align technology with business strategy to deliver measurable impact and long-term value.</p>
+              </div>
             </div>
 
             <Button className="group bg-green-500 hover:bg-green-400 text-[#1a3a2c] hover:text-[#1a3a2c] rounded-full px-8 py-6 text-lg font-bold shadow-lg hover:shadow-green-500/30 transition-all duration-300 transform hover:-translate-y-1 w-full sm:w-auto">
