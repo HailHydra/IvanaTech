@@ -2,10 +2,12 @@ import React from 'react';
 import { ArrowLeft, ShoppingBag, CheckCircle, Star, ShoppingCart, CreditCard, Package } from 'lucide-react';
 import { Link } from 'react-router-dom';
 import { Header, Footer } from '@/components';
+import ScrollToTop from '@/components/ScrollToTop';
 
 const ECommerce = () => {
   return (
     <div className="min-h-screen">
+      <ScrollToTop />
       <Header />
       
       <section className="service-hero" style={{ padding: '4rem 0', background: 'hsl(var(--primary))', overflowX: 'hidden' }}>
@@ -114,19 +116,25 @@ const ECommerce = () => {
             <div className="service-visual">
               <div style={{
                 background: 'rgba(255, 255, 255, 0.05)',
-                border: '1px solid rgba(255, 255, 255, 0.1)',
-                borderRadius: '1rem',
-                padding: '2rem',
-                textAlign: 'center'
+                border: '1px solid rgba(255, 255, 255, 0.05)',
+                borderRadius: '0.5rem',
+                padding: '1rem',
+                textAlign: 'center',
+                margin: '0 auto',
+                maxWidth: '800px'
               }}>
                 <img 
-                  src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&q=80"
+                  src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=600&q=80"
                   alt="E-Commerce Store"
                   style={{
                     width: '100%',
+                    maxWidth: '500px',
                     height: 'auto',
                     borderRadius: '0.5rem',
-                    marginBottom: '1.5rem'
+                    marginBottom: '1rem',
+                    display: 'block',
+                    marginLeft: 'auto',
+                    marginRight: 'auto'
                   }}
                 />
                 <div className="rating" style={{ display: 'flex', justifyContent: 'center', gap: '0.25rem', marginBottom: '1rem' }}>
@@ -155,7 +163,13 @@ const ECommerce = () => {
             Complete E-Commerce Platform Features
           </h2>
 
-          <div className="details-grid" style={{ display: 'grid', gridTemplateColumns: '1fr', gap: '1.5rem', maxWidth: '600px', margin: '0 auto' }}>
+          <div className="details-grid" style={{ 
+            display: 'grid', 
+            gridTemplateColumns: 'repeat(auto-fit, minmax(300px, 1fr))', 
+            gap: '1.5rem', 
+            maxWidth: '1200px', 
+            margin: '0 auto'
+          }}>
             {[
               {
                 title: 'Shopping Cart',

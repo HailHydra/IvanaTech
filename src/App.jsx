@@ -10,6 +10,7 @@ import LandingPages from "./pages/Landing-Pages";
 import AISolutions from "./pages/AI-Solutions";
 import WhatsAppAutomation from "./pages/WhatsApp-Automation";
 import ECommerce from "./pages/E-Commerce";
+import useScrollToTop from "./hooks/useScrollToTop";
 
 const queryClient = new QueryClient();
 
@@ -18,6 +19,7 @@ const App = () => (
     <TooltipProvider>
       <Toaster position="top-center" richColors />
       <BrowserRouter>
+        <useScrollToTop />
         <Routes>
           <Route path="/" element={<Index />} />
           <Route path="/CRMs" element={<CRMs />} />
@@ -32,5 +34,14 @@ const App = () => (
     </TooltipProvider>
   </QueryClientProvider>
 );
+
+// Ensure scroll to top on initial page load
+if (typeof window !== 'undefined') {
+  window.addEventListener('load', () => {
+    window.scrollTo(0, 0);
+    document.documentElement.scrollTop = 0;
+    document.body.scrollTop = 0;
+  });
+}
 
 export default App;
