@@ -21,7 +21,7 @@ const storyCards = [
 const AboutSection = () => {
   return (
     // Main Section: Subtle mint-green background (bg-green-50)
-    <section className="relative overflow-hidden py-16 sm:py-24 lg:py-32 bg-green-50 font-sans">
+    <section className="relative overflow-hidden overflow-x-hidden py-16 sm:py-24 lg:py-32 bg-white font-sans">
       {/* ABSTRACT SHAPES (Geometric & Pastel) */}
 
       {/* Abstract Shape 1 (Large, floating blob - Top Left) - Teal Pastel */}
@@ -59,7 +59,7 @@ const AboutSection = () => {
         <div
           className="lg:grid lg:grid-cols-12 lg:gap-16 items-center p-8 md:p-12 lg:p-16 rounded-3xl bg-white shadow-2xl transition duration-500 hover:shadow-3xl"
           style={{
-            border: '4px dotted #34D399', /* Mint Green Dotted Border (Tailwind green-500) */
+            border: '2px solid #065f46', /* Dark Green Solid Border */
           }}
         >
 
@@ -74,13 +74,13 @@ const AboutSection = () => {
               <p className="text-base font-semibold text-teal-600 uppercase tracking-widest mb-2">
                 About Us
               </p>
-              <h2 className="text-4xl font-serif font-extrabold text-gray-900 sm:text-5xl lg:text-6xl mb-6 leading-tight">
-                Our Story: Making the <span className="text-transparent bg-clip-text bg-gradient-to-r from-teal-600 to-green-500 font-sans">Complex Simple</span>.
+              <h2 className="text-4xl font-serif font-normal text-black sm:text-5xl lg:text-6xl mb-6 leading-tight">
+                Our Story: Making the Complex Simple.
               </h2>
-              <p className="mt-4 text-lg text-gray-600 leading-relaxed max-w-3xl">
+              <p className="mt-4 text-lg text-gray-600 leading-relaxed max-w-3xl font-normal">
                 It all started in a cramped garage with two laptops and an impossible dream. We watched local businesses struggle with technology that was supposed to help them, not hinder them. That's when we made a promise: to build solutions that feel like magic but work like science.
               </p>
-              <p className="mt-4 text-lg text-gray-600 leading-relaxed max-w-3xl font-medium">
+              <p className="mt-4 text-lg text-gray-600 leading-relaxed max-w-3xl font-normal">
                 Today, that promise has evolved into a global mission—helping companies worldwide transform their digital presence with technology that empowers, inspires, and delights. Every project we undertake carries forward that original spark.
               </p>
             </div>

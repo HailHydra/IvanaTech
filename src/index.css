@@ -47,5 +47,14 @@ All colors MUST be HSL.
 
   body {
     @apply bg-background text-foreground font-sans;
+    overflow-x: hidden;
+  }
+  
+  html {
+    overflow-x: hidden;
+  }
+  
+  #root {
+    overflow-x: hidden;
   }
 }

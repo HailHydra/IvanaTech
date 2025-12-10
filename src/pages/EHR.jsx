@@ -8,7 +8,7 @@ const EHR = () => {
     <div className="min-h-screen">
       <Header />
       
-      <section className="service-hero" style={{ padding: '6rem 0', background: 'hsl(var(--primary))' }}>
+      <section className="service-hero" style={{ padding: '4rem 0', background: 'hsl(var(--primary))', overflowX: 'hidden' }}>
         <div className="container" style={{ maxWidth: '1200px', margin: '0 auto', padding: '0 2rem' }}>
           <div className="back-nav" style={{ marginBottom: '2rem' }}>
             <Link 
@@ -34,7 +34,7 @@ const EHR = () => {
             </Link>
           </div>
 
-          <div className="service-content" style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '4rem', alignItems: 'center' }}>
+          <div className="service-content" style={{ display: 'grid', gridTemplateColumns: '1fr', gap: '3rem', alignItems: 'center' }}>
             <div className="service-info">
               <div className="service-icon" style={{ display: 'flex', alignItems: 'center', gap: '1rem', marginBottom: '2rem' }}>
                 <div style={{ 
@@ -46,7 +46,7 @@ const EHR = () => {
                   <Clipboard className="w-8 h-8" />
                 </div>
                 <h1 style={{ 
-                  fontSize: '3rem', 
+                  fontSize: '2.5rem', 
                   fontWeight: '600', 
                   color: 'hsl(var(--primary-foreground))',
                   margin: 0,
@@ -143,7 +143,7 @@ const EHR = () => {
         </div>
       </section>
 
-      <section className="service-details" style={{ padding: '4rem 0', background: 'hsl(var(--background))' }}>
+      <section className="service-details" style={{ padding: '3rem 0', background: 'hsl(var(--background))', overflowX: 'hidden' }}>
         <div className="container" style={{ maxWidth: '1200px', margin: '0 auto', padding: '0 2rem' }}>
           <h2 style={{ 
             fontSize: '2.5rem', 
@@ -155,7 +155,7 @@ const EHR = () => {
             Advanced Healthcare EHR Features
           </h2>
 
-          <div className="details-grid" style={{ display: 'grid', gridTemplateColumns: 'repeat(3, 1fr)', gap: '2rem' }}>
+          <div className="details-grid" style={{ display: 'grid', gridTemplateColumns: '1fr', gap: '1.5rem', maxWidth: '600px', margin: '0 auto' }}>
             {[
               {
                 title: 'HIPAA Compliant',
@@ -187,7 +187,7 @@ const EHR = () => {
             ].map((item, index) => (
               <div key={index} style={{
                 background: 'white',
-                padding: '2rem',
+                padding: '1.5rem',
                 borderRadius: '1rem',
                 boxShadow: '0 4px 6px rgba(0, 0, 0, 0.1)',
                 textAlign: 'center'

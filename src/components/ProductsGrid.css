@@ -1,6 +1,7 @@
 .products-grid {
   padding: 5rem 0;
   background: hsl(var(--primary));
+  overflow-x: hidden;
 }
 
 .products-container {

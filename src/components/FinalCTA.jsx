@@ -25,7 +25,7 @@ const benefits = [
 
 const FinalCTA = () => {
   return (
-    <section className="relative overflow-hidden py-16 sm:py-24 lg:py-32 bg-[#1a3a2c] font-sans">
+    <section className="relative overflow-hidden overflow-x-hidden py-16 sm:py-24 lg:py-32 bg-[#1a3a2c] font-sans">
       {/* Abstract Background Shapes */}
       <div
         className="absolute top-0 right-0 w-96 h-96 bg-teal-500 rounded-full mix-blend-overlay filter blur-3xl opacity-20 animate-pulse"
@@ -111,10 +111,6 @@ const FinalCTA = () => {
           {/* Images Column - Order 2 (Bottom on mobile, Right on Desktop) */}
           <div className="order-2 flex flex-col gap-6 relative">
             {/* Floating Badge */}
-            <div className="absolute -top-6 -right-6 z-20 bg-white p-4 rounded-full shadow-xl animate-bounce" style={{ animationDuration: '3s' }}>
-              <span className="text-2xl">🚀</span>
-            </div>
-
             <div className="relative group">
               <div className="absolute inset-0 bg-teal-500 rounded-3xl rotate-2 opacity-20 group-hover:rotate-3 transition-transform duration-300"></div>
               <div className="relative h-64 sm:h-80 rounded-3xl overflow-hidden shadow-2xl border-4 border-white/10">

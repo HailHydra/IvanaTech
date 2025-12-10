@@ -1,6 +1,7 @@
 .testimonials {
   padding: 5rem 0;
   background: hsl(var(--background));
+  overflow-x: hidden;
 }
 
 .testimonials-container {
