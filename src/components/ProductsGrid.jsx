@@ -1,5 +1,7 @@
 import { ArrowRight, Users, Clipboard, Layout, Cpu, MessageSquare, ShoppingBag } from 'lucide-react';
 import { Link } from 'react-router-dom';
+import overlayimg from '../assets/image.png';
+import overlayimg1 from '../assets/image1.png';
 import './ProductsGrid.css';
 
 const ProductsGrid = () => {
@@ -60,33 +62,34 @@ const ProductsGrid = () => {
             We deliver cutting-edge services designed to drive growth and efficiency.
           </p>
         </div>
-
         <div className="products-list">
+          <img src={overlayimg} alt="overlay-image" className='overlay-image img-left'/>
+          <img src={overlayimg1}alt="overlay-image" className='overlay-image img-right'/>
           {services.map((service, index) => (
             <Link 
               key={index} 
               to={service.path}
               className="product-card"
-              style={{
-                textDecoration: 'none',
-                background: 'rgba(255, 255, 255, 0.05)',
-                border: '1px solid rgba(255, 255, 255, 0.1)',
-                padding: '2rem',
-                borderRadius: '1rem',
-                display: 'flex',
-                justifyContent: 'space-between',
-                alignItems: 'flex-start',
-                cursor: 'pointer',
-                transition: 'all 0.3s'
-              }}
-              onMouseOver={(e) => {
-                e.currentTarget.style.background = 'rgba(255, 255, 255, 0.08)';
-                e.currentTarget.style.transform = 'translateY(-2px)';
-              }}
-              onMouseOut={(e) => {
-                e.currentTarget.style.background = 'rgba(255, 255, 255, 0.05)';
-                e.currentTarget.style.transform = 'translateY(0)';
-              }}
+              // style={{
+              //   textDecoration: 'none',
+              //   background: 'rgba(255, 255, 255, 0.05)',
+              //   border: '1px solid rgba(255, 255, 255, 0.1)',
+              //   padding: '2rem',
+              //   borderRadius: '1rem',
+              //   display: 'flex',
+              //   justifyContent: 'space-between',
+              //   alignItems: 'flex-start',
+              //   cursor: 'pointer',
+              //   transition: 'all 0.3s'
+              // }}
+              // onMouseOver={(e) => {
+              //   e.currentTarget.style.background = 'rgba(255, 255, 255, 0.08)';
+              //   e.currentTarget.style.transform = 'translateY(-2px)';
+              // }}
+              // onMouseOut={(e) => {
+              //   e.currentTarget.style.background = 'rgba(255, 255, 255, 0.05)';
+              //   e.currentTarget.style.transform = 'translateY(0)';
+              // }}
             >
               <div className="flex items-start">
                 <div className="p-2 mr-4 rounded-lg bg-green-50 text-green-600">
